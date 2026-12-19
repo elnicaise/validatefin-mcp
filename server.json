@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.elnicaise/validatefin",
   "title": "ValidateFin",
-  "description": "Validate SEPA (pain.001/pain.008), UBL/Peppol & XRechnung invoices, camt.052/053/054 statements, ACH/NACHA files, IBANs and US ABA routing numbers, and convert MT940 and BAI2 to camt.053 — 100% locally, no data leaves your machine.",
-  "version": "1.2.1",
+  "description": "Validate and convert financial files on your machine: SEPA, UBL, XRechnung, KSeF, camt, ACH, QR.",
+  "version": "1.3.2",
   "repository": {
     "url": "https://github.com/elnicaise/validatefin-mcp",
     "source": "github"
@@ -14,7 +14,7 @@
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "@validatefin/mcp",
-      "version": "1.2.1",
+      "version": "1.3.2",
       "transport": {
         "type": "stdio"
       }
